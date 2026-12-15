@@ -2,17 +2,9 @@
     "owner": {
         "username": "lordrifango",
         "email": "riff59682@gmail.com"
-        
     },
-
     "records": {
-      
-        "CNAME": "cherif-hamed-coulibaly.netlify.app"
-     
-      
-        
-        
-      
+        "A": ["75.2.60.5"]
     },
     "proxied": false
 }
